@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="With Gratitude — 心からの感謝を込めて">
+<title>With Gratitude</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<header class="topbar">
+  <a class="brand" href="#" id="homeLink">WITH GRATITUDE</a>
+  <div class="audio-controls">
+    <button id="bgmToggle" class="small-control" aria-label="BGMオン・オフ">BGM ON</button>
+    <button id="seToggle" class="small-control" aria-label="効果音オン・オフ">SE ON</button>
+    <button id="muteToggle" class="small-control" aria-label="全体ミュート">MUTE</button>
+    <label class="volume-wrap"><span>VOL</span><input id="volume" type="range" min="0" max="1" step="0.01" value="0.55"></label>
+  </div>
+</header>
+
+<main>
+<section id="home" class="home-screen">
+  <div class="eyebrow">A LITTLE GIFT OF THANKS</div>
+  <h1>With <em>Gratitude</em></h1>
+  <p class="intro">たくさんの思い出と、心からのありがとうを込めて。</p>
+  <div class="gift-stage" aria-label="ゴールドリボンのギフトボックス">
+    <div class="gift-glow"></div>
+    <div class="gift-box">
+      <div class="box-lid"><span class="lid-ribbon"></span></div>
+      <div class="box-front"><span class="box-ribbon"></span><span class="box-shine"></span></div>
+      <div class="bow"><i></i><b></b><span></span></div>
+    </div>
+    <div class="gift-shadow"></div>
+  </div>
+  <p class="choose-label">OPEN A LETTER</p>
+  <div class="name-grid" id="nameGrid"></div>
+  <div class="lower-links">
+    <button class="text-link" data-view="lyrics_en">The Lyrics</button>
+    <span>✦</span>
+    <button class="text-link" data-view="lyrics_ja">日本語訳</button>
+  </div>
+</section>
+
+<section id="reader" class="reader hidden">
+  <div class="reader-actions">
+    <button id="backHome" class="back-button">← BACK</button>
+    <div class="reader-tools">
+      <button id="showAll" class="outline-button">全文を表示</button>
+      <button id="fullscreen" class="outline-button">全画面表示 ⛶</button>
+    </div>
+  </div>
+  <div class="opening-glow"></div>
+  <article class="paper" id="paper">
+    <div class="paper-kicker">WITH GRATITUDE</div>
+    <h2 id="readerTitle"></h2>
+    <div class="gold-rule"><span>✦</span></div>
+    <div id="readerText" class="letter-text"></div>
+    <div class="paper-end">心からの感謝を込めて <span>✧</span></div>
+  </article>
+</section>
+</main>
+
+<div id="fullscreenLayer" class="fullscreen-layer hidden">
+  <div class="fullscreen-toolbar">
+    <span id="fullscreenLabel">WITH GRATITUDE</span>
+    <button id="closeFullscreen" aria-label="全画面表示を閉じる">閉じる ✕</button>
+  </div>
+  <div id="fullscreenContent" class="fullscreen-content"></div>
+</div>
+
+<audio id="bgm" src="Glad I Knew You(1).mp3" preload="auto" loop></audio>
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
